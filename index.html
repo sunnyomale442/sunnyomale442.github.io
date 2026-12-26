@@ -1,0 +1,861 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Sunday Omale — PMP business analyst transitioning to cybersecurity and networking. triOS College IT projects with evidence: Wazuh SIEM, Windows Server & Active Directory, Linux, networking.">
+<meta name="author" content="Sunday Omale">
+<meta name="theme-color" content="#0b2a52">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Sunday Omale — Cybersecurity &amp; Networking Portfolio">
+<meta property="og:description" content="PMP business analyst transitioning to cybersecurity and networking. 10 triOS IT projects with evidence packs: Wazuh SIEM, Windows Server &amp; AD, Linux, networking. Available to start now.">
+<meta property="og:image" content="assets/bd56192b4e1d.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Cybersecurity and Networking — Sunday Omale portfolio">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="assets/bd56192b4e1d.jpg">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Sunday Omale",
+"jobTitle":"Business Analyst transitioning to Cybersecurity and Networking",
+"address":{"@type":"PostalAddress","addressRegion":"Ontario","addressCountry":"CA"},
+"email":"mailto:sunnyomale442@gmail.com",
+"sameAs":["https://www.linkedin.com/in/sunday-omale-1317a6292"],
+"alumniOf":[{"@type":"CollegeOrUniversity","name":"Lambton College"},
+{"@type":"CollegeOrUniversity","name":"Ahmadu Bello University"},
+{"@type":"CollegeOrUniversity","name":"Kogi State University"}],
+"knowsAbout":["Wazuh SIEM","Active Directory","Windows Server","Linux administration","Networking","Business analysis","Project management"]}
+</script>
+<link rel="icon" href="data:,">
+<title>Sunday Omale — Cybersecurity &amp; Networking Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f4f6f9; --surface:#ffffff; --surface2:#eef2f7; --ink:#132033; --muted:#46586e;
+  --line:#d9e1ec; --navy:#0b2a52; --navy2:#123f74; --accent:#0e7cc4; --accent-ink:#0a5a8f;
+  --chip:#e8f1f9; --chip-ink:#14456e; --gold:#7d5410; --green:#14663d;
+  --shadow:0 6px 20px rgba(11,42,82,.07);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0a1220; --surface:#101c2e; --surface2:#16253c; --ink:#e8eef7; --muted:#b3c2d6;
+    --line:#263950; --accent:#4db2ec; --accent-ink:#8fd0f7; --chip:#1a304e; --chip-ink:#c4e2f7;
+    --gold:#e8b45c; --green:#5cc98f; --shadow:0 6px 20px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto} *{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.55;
+  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+h1,h2,h3{font-family:"Archivo",system-ui,sans-serif;line-height:1.15;margin:0}
+a{color:var(--accent-ink)}
+a,button,summary{touch-action:manipulation;-webkit-tap-highlight-color:rgba(14,124,196,.3)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{max-width:1060px;margin:0 auto;padding:0 20px}
+.skip{position:fixed;top:0;left:0;transform:translateY(-110%);visibility:hidden;pointer-events:none;background:var(--navy);color:#fff;z-index:50;
+  padding:12px 18px;border-radius:0 0 10px 0;font-weight:700;text-decoration:none}
+.skip:focus{transform:none;visibility:visible;pointer-events:auto}
+
+/* ---------- Hero: the 5-second test ---------- */
+.hero{background:linear-gradient(115deg,#071e3c 0%,#0b2a52 50%,#15508f 100%);color:#fff;overflow:hidden;position:relative}
+.hero .wrap{padding-top:44px;padding-bottom:36px;position:relative;z-index:1}
+.hero-net{position:absolute;right:-40px;top:0;height:100%;width:min(520px,65vw);opacity:.45;pointer-events:none}
+.hero h1{font-size:clamp(2.3rem,6vw,3.6rem);font-weight:800;letter-spacing:-.01em}
+.hero .headline{font-size:clamp(1.08rem,2.6vw,1.32rem);color:#e2effb;max-width:40rem;margin:12px 0 0;font-weight:600}
+.hero .headline span{color:#9fd0f2}
+.targets{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 0;padding:0;list-style:none}
+.targets li{font-size:.9rem;font-weight:700;color:#fff;background:rgba(255,255,255,.13);
+  border:1px solid rgba(255,255,255,.35);border-radius:99px;padding:6px 14px}
+.targets li:first-child{background:#0b6fae;border-color:#0b6fae}
+.targets .fc{font-weight:600;font-size:.8em;opacity:.85;margin-left:5px}
+.hero .meta{color:#bcd6ef;margin:16px 0 0;font-size:.97rem}
+.hero .meta strong{color:#fff;font-weight:600}
+.avail-dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:#3ddc84;margin-right:8px;vertical-align:1px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:11px 22px;border-radius:10px;
+  font-weight:700;font-size:.98rem;text-decoration:none;border:1.5px solid transparent;transition:background .15s}
+.btn-primary{background:#0b6fae;color:#fff}
+.btn-primary:hover{background:#0a659e}
+.btn-ghost{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.16)}
+.hero-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:32px;max-width:820px}
+.stat{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:13px 15px}
+.stat b{display:block;font-family:"Archivo",sans-serif;font-size:1.45rem;line-height:1.1}
+.stat span{font-size:.83rem;color:#c4dcf2;line-height:1.35;display:block;margin-top:3px}
+@media(max-width:680px){
+  .hero h1{font-size:2.05rem}
+  .hero-stats{grid-template-columns:1fr 1fr;gap:9px;margin-top:20px}
+  .hero-stats .stat:nth-child(n+3){display:none}
+  .hero-net{opacity:.25}
+  .hero .wrap{padding-top:28px;padding-bottom:26px}
+  .hero .headline{margin-top:9px}
+  .targets{gap:6px;margin-top:15px}
+  .targets li{font-size:.85rem;padding:5px 11px}
+  .hero .meta{margin-top:13px;font-size:.93rem}
+  .hero-actions{margin-top:17px;gap:9px}
+  .stat{padding:10px 12px}
+  .stat b{font-size:1.22rem}
+}
+
+/* ---------- Sticky nav: persistent wayfinding + contact ---------- */
+.nav{position:sticky;top:0;z-index:20;background:var(--surface);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:2px;padding-top:5px;padding-bottom:5px}
+.nav .brand{font-family:"Archivo",sans-serif;font-weight:800;font-size:.98rem;color:var(--ink);
+  text-decoration:none;padding:8px 10px 8px 0;margin-right:6px;white-space:nowrap}
+.nav a.item{white-space:nowrap;text-decoration:none;color:var(--muted);font-weight:600;font-size:.93rem;
+  padding:9px 11px;border-radius:9px;min-height:44px;display:inline-flex;align-items:center}
+.nav a.item:hover{background:var(--surface2);color:var(--ink)}
+.nav a.item[aria-current="true"]{background:var(--surface2);color:var(--ink);box-shadow:inset 0 -3px 0 var(--accent)}
+.nav .nav-cta{margin-left:auto;background:var(--navy);color:#fff;font-weight:700;font-size:.9rem;
+  text-decoration:none;padding:9px 16px;border-radius:9px;min-height:44px;display:inline-flex;align-items:center;white-space:nowrap}
+.nav .nav-cta:hover{background:var(--navy2)}
+@media (prefers-color-scheme: dark){.nav .nav-cta{background:var(--accent);color:#06233c}}
+@media(max-width:640px){.nav .brand{display:none}.nav .wrap{padding-left:12px;padding-right:12px;gap:0}.nav a.item{padding:9px 6px;font-size:.86rem}.nav .nav-cta{padding:9px 11px;font-size:.86rem}}
+
+/* ---------- Sections ---------- */
+section{padding:48px 0 4px}
+.sec-head{margin-bottom:20px}
+.sec-head h2{font-size:clamp(1.5rem,3.4vw,1.95rem);font-weight:800}
+.sec-head p{color:var(--muted);max-width:44rem;margin:7px 0 0;font-size:1rem}
+.rule{width:48px;height:4px;border-radius:2px;background:var(--accent);margin-bottom:13px}
+
+/* ---------- Projects ---------- */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:8px}
+.filters button{min-height:44px;padding:9px 15px;border-radius:99px;border:1.5px solid var(--line);
+  background:var(--surface);color:var(--muted);font:inherit;font-weight:700;font-size:.92rem;cursor:pointer}
+.filters button:hover{border-color:var(--accent);color:var(--ink)}
+.filters button[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:#fff}
+@media (prefers-color-scheme: dark){.filters button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#06233c}}
+.proj-count{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.filters{margin-bottom:16px}
+.proj-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+@media(max-width:820px){.proj-grid{grid-template-columns:1fr}}
+.proj{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.proj[hidden]{display:none}
+.proj.featured{border-top:4px solid var(--accent)}
+.proj .thumb{display:block;margin:14px 0 2px;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--surface2)}
+.proj .thumb img{display:block;width:100%;aspect-ratio:16/7.5;object-fit:cover;object-position:top}
+.proj-top{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
+.proj .module{font-family:"IBM Plex Mono",monospace;font-size:.73rem;letter-spacing:.07em;text-transform:uppercase;color:var(--accent-ink);margin:0 0 5px}
+.proj h3{font-size:1.18rem;font-weight:700}
+.grade{flex:none;text-align:center;background:var(--surface2);border:1px solid var(--line);border-radius:12px;padding:6px 11px}
+.grade b{display:block;font-family:"Archivo",sans-serif;font-size:1.15rem;color:var(--green);line-height:1.1}
+.grade span{display:block;font-size:.66rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);line-height:1.3}
+.proj .kind{display:inline-block;margin-top:11px;font-size:.83rem;font-weight:700;color:var(--gold)}
+.proj .kind .star{color:var(--accent-ink)}
+.proj>p{margin:7px 0 0;color:var(--muted);font-size:.97rem}
+.chips{display:flex;flex-wrap:wrap;gap:7px}
+.proj .chips{margin-top:13px}
+.chip{background:var(--chip);color:var(--chip-ink);font-size:.85rem;font-weight:600;padding:5px 11px;border-radius:99px}
+.proj-actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:auto;padding-top:17px}
+.evidence{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:10px 17px;border-radius:10px;
+  background:var(--navy);color:#fff;font-weight:700;font-size:.94rem;text-decoration:none;border:1.5px solid var(--navy);transition:background .15s}
+.evidence:hover{background:var(--navy2)}
+.evidence .pdf{font-family:"IBM Plex Mono",monospace;font-size:.72rem;font-weight:600;opacity:.85}
+@media (prefers-color-scheme: dark){.evidence{background:var(--accent);border-color:var(--accent);color:#06233c}.evidence:hover{background:#7cc4f2}}
+.proj details{margin-top:14px;border-top:1px solid var(--line);padding-top:4px}
+.proj summary{cursor:pointer;font-weight:700;color:var(--accent-ink);min-height:44px;display:flex;align-items:center;list-style:none;font-size:.95rem}
+.proj summary::-webkit-details-marker{display:none}
+.proj summary::after{content:"+";margin-left:auto;font-size:1.25rem;line-height:1}
+.proj details[open] summary::after{content:"–"}
+.proj details ul{margin:4px 0 2px;padding-left:19px;color:var(--muted);font-size:.94rem}
+.proj details li{margin:5px 0}
+.proj details li b{color:var(--ink);font-weight:600}
+.proj .honest{margin:11px 0 2px;font-size:.89rem;color:var(--muted);background:var(--surface2);border-radius:10px;padding:10px 13px}
+.proj-note{color:var(--muted);margin:20px 0 0;font-size:.94rem;max-width:46rem}
+
+/* ---------- Skills ---------- */
+.skills-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+@media(max-width:820px){.skills-grid{grid-template-columns:1fr}}
+.skill-group{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px;box-shadow:var(--shadow)}
+.skill-group h3{font-size:1.02rem;margin-bottom:12px}
+
+/* ---------- Experience ---------- */
+.timeline{position:relative;margin:4px 0 0;padding:0;list-style:none}
+.timeline::before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:var(--line)}
+.timeline li{position:relative;padding:0 0 22px 36px}
+.timeline li::before{content:"";position:absolute;left:0;top:7px;width:16px;height:16px;border-radius:50%;
+  background:var(--surface);border:3.5px solid var(--accent)}
+.timeline .when{font-family:"IBM Plex Mono",monospace;font-size:.82rem;color:var(--accent-ink);font-weight:600}
+.timeline h3{font-size:1.07rem;margin:2px 0 3px}
+.timeline p{margin:0;color:var(--muted);max-width:44rem;font-size:.97rem}
+
+/* ---------- Credentials & education ---------- */
+.cred-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media(max-width:820px){.cred-grid{grid-template-columns:1fr}}
+.cred{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:19px 20px;box-shadow:var(--shadow)}
+.cred .abbr{font-family:"Archivo",sans-serif;font-weight:800;font-size:1.45rem;color:var(--accent-ink)}
+.cred h3{font-size:.99rem;margin:4px 0 5px}
+.cred p{margin:0;color:var(--muted);font-size:.92rem}
+.edu{margin-top:16px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:6px 22px;box-shadow:var(--shadow)}
+.edu-row{display:flex;flex-wrap:wrap;gap:4px 16px;justify-content:space-between;padding:13px 0;border-bottom:1px solid var(--line)}
+.edu-row:last-child{border-bottom:0}
+.edu-row span{color:var(--muted)}
+.edu-row .when{font-family:"IBM Plex Mono",monospace;font-size:.85rem;color:var(--accent-ink);white-space:nowrap}
+
+/* ---------- About ---------- */
+.about-grid{display:grid;grid-template-columns:1.55fr 1fr;gap:26px;align-items:start}
+@media(max-width:820px){.about-grid{grid-template-columns:1fr}}
+.about-grid p{margin:0 0 13px;font-size:1.02rem;max-width:42rem}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:21px;box-shadow:var(--shadow)}
+.card h3{font-size:1.06rem;margin-bottom:10px}
+.role-list{list-style:none;margin:0;padding:0}
+.role-list li{padding:8px 0;border-bottom:1px solid var(--line);font-weight:600;font-size:.97rem;display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.role-list li:last-child{border-bottom:0}
+.role-list .tag{font-family:"IBM Plex Mono",monospace;font-size:.72rem;color:var(--accent-ink);background:var(--chip);padding:2px 8px;border-radius:99px;white-space:nowrap}
+.card .note{color:var(--muted);font-size:.92rem;margin:11px 0 0}
+
+/* ---------- Contact & footer ---------- */
+.contact{background:linear-gradient(115deg,#071e3c,#123f74);color:#fff;border-radius:20px;padding:32px 30px;margin:44px 0 52px}
+.contact h2{font-size:clamp(1.5rem,3.4vw,1.95rem);font-weight:800}
+.contact p{color:#d3e4f5;max-width:38rem;margin:9px 0 21px}
+footer{border-top:1px solid var(--line);padding:20px 0 32px;color:var(--muted);font-size:.9rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:6px 22px;justify-content:space-between}
+footer a{font-weight:600}
+/* ---------- Evidence viewer (in-page; no new tab needed) ---------- */
+html.viewer-open{overflow:hidden}
+.viewer{position:fixed;inset:0;z-index:60;background:rgba(4,17,34,.97);display:flex;flex-direction:column}
+.viewer[hidden]{display:none}
+.viewer-bar{display:flex;align-items:center;gap:10px;background:#0b2a52;color:#fff;
+  padding:10px 14px;padding-top:max(env(safe-area-inset-top,0px),10px);border-bottom:1px solid rgba(255,255,255,.18)}
+.viewer-title{flex:1;min-width:0}
+.viewer-title strong{display:block;font-family:"Archivo",sans-serif;font-size:1rem;line-height:1.25;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.viewer-title span{display:block;font-size:.8rem;color:#bcd6ef}
+.viewer-pdf,.viewer-close{flex:none;display:inline-flex;align-items:center;min-height:44px;padding:9px 15px;
+  border-radius:9px;font:inherit;font-weight:700;font-size:.9rem;text-decoration:none;cursor:pointer}
+.viewer-pdf{background:rgba(255,255,255,.1);color:#fff;border:1.5px solid rgba(255,255,255,.5)}
+.viewer-close{background:#0b6fae;color:#fff;border:1.5px solid #0b6fae}
+.viewer-scroll{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;
+  padding:16px 14px;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px),28px)}
+.viewer-pages{max-width:880px;margin:0 auto}
+.viewer-pages figure{margin:0 0 18px}
+.viewer-pages figcaption{color:#bcd6ef;font-family:"IBM Plex Mono",monospace;font-size:.75rem;margin:0 2px 6px}
+.viewer-pages img{display:block;width:100%;height:auto;background:#fff;border-radius:6px}
+.viewer-end{max-width:880px;margin:4px auto 0;text-align:center;color:#bcd6ef;font-size:.92rem}
+.viewer-end button{margin-top:10px}
+@media(max-width:560px){
+  .viewer-bar{gap:8px;padding-left:12px;padding-right:12px}
+  .viewer-title strong{white-space:normal;font-size:.92rem}
+  .viewer-pdf,.viewer-close{padding:9px 11px;font-size:.85rem}
+}
+@media print{
+  .viewer{display:none!important}
+  .nav,.filters,.proj-count,.hero-actions,.hero-net{display:none}
+  section{padding-top:24px}
+  .proj,.skill-group,.cred,.edu,.card{break-inside:avoid;box-shadow:none}
+  .hero,.contact{background:#fff;color:var(--ink);border:1px solid var(--line)}
+  .hero .headline,.hero .meta,.contact p{color:var(--muted)}
+  .hero .headline span,.hero .meta strong{color:var(--ink)}
+  .targets li{color:var(--ink);background:var(--surface2);border-color:var(--line)}
+  .stat{border-color:var(--line);background:#fff}
+  .stat span{color:var(--muted)}
+  .contact a[href*="linkedin"]::after,footer a[href*="linkedin"]::after{content:" (linkedin.com/in/sunday-omale-1317a6292)";font-weight:400}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#projects">Skip to projects</a>
+
+<header class="hero" id="top">
+  <svg class="hero-net" viewBox="0 0 560 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <g fill="none" stroke="#7db9e8" stroke-width="1" opacity=".7">
+      <path d="M90 60 L210 30 L330 90 L450 40 L520 130 L430 210 L520 300 L400 350 L280 290 L150 340 L60 240 L90 60"/>
+      <path d="M210 30 L280 160 L330 90 M280 160 L430 210 M280 160 L150 340 M280 160 L60 240 M430 210 L400 350 M150 340 L280 290 M90 60 L280 160 M450 40 L430 210"/>
+    </g>
+    <g fill="#cfe7fa">
+      <circle cx="90" cy="60" r="4"/><circle cx="210" cy="30" r="5"/><circle cx="330" cy="90" r="4"/>
+      <circle cx="450" cy="40" r="5"/><circle cx="520" cy="130" r="4"/><circle cx="430" cy="210" r="6"/>
+      <circle cx="520" cy="300" r="4"/><circle cx="400" cy="350" r="5"/><circle cx="280" cy="290" r="4"/>
+      <circle cx="150" cy="340" r="5"/><circle cx="60" cy="240" r="4"/><circle cx="280" cy="160" r="6"/>
+    </g>
+  </svg>
+  <div class="wrap">
+    <h1>Sunday Omale</h1>
+    <p class="headline">Business Analyst (PMP · CBAP) moving into <span>IT support, cybersecurity &amp; networking</span> — with hands-on lab proof, not just coursework.</p>
+    <ul class="targets" aria-label="Roles I am targeting">
+      <li>IT Technical Support<span class="fc">· first choice</span></li>
+      <li>Cybersecurity Analyst</li>
+      <li>Network Support</li>
+      <li>IT Business Analyst</li>
+    </ul>
+    <p class="meta"><strong><span class="avail-dot" aria-hidden="true"></span>Available to start now</strong>, alongside my diploma (finishing May 2027).<br><strong>Ontario, Canada</strong> · Remote preferred, hybrid welcome, open to relocating</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="#projects">See the proof ↓</a>
+      <a class="btn btn-ghost" href="https://www.linkedin.com/in/sunday-omale-1317a6292" target="_blank" rel="noopener">Connect on LinkedIn</a>
+      <a class="btn btn-ghost" href="mailto:sunnyomale442@gmail.com?subject=Opportunity%20for%20Sunday%20Omale">Email me</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><b>13 years</b><span>in banking — operations, then business analysis</span></div>
+      <div class="stat"><b>10 projects</b><span>documented below, each with an evidence pack</span></div>
+      <div class="stat"><b>88–99%</b><span>module grades across the projects below</span></div>
+      <div class="stat"><b>PMP · CBAP</b><span>both active, alongside the IT diploma</span></div>
+    </div>
+  </div>
+</header>
+
+<nav class="nav" aria-label="Sections">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Sunday Omale — back to top">Sunday Omale</a>
+    <a class="item" href="#projects">Projects</a>
+    <a class="item" href="#skills">Skills</a>
+    <a class="item" href="#experience">Experience</a>
+    <a class="item" href="#about">About</a>
+    <a class="nav-cta" href="https://www.linkedin.com/in/sunday-omale-1317a6292" target="_blank" rel="noopener">LinkedIn ↗</a>
+  </div>
+</nav>
+
+<main class="wrap" id="main">
+
+  <section id="projects">
+    <div class="sec-head">
+      <div class="rule"></div>
+      <h2>Projects — proof of work</h2>
+      <p>Ten individual triOS projects, strongest first — each labelled lab, written assignment or simulated case. <strong>View evidence</strong> opens cleaned screenshots of the actual work right here — scroll through the pages, or download the PDF from inside the viewer.</p>
+    </div>
+
+    <div class="filters" role="group" aria-label="Filter projects">
+      <button type="button" data-filter="all" aria-pressed="true">All · 10</button>
+      <button type="button" data-filter="security" aria-pressed="false">Security · 2</button>
+      <button type="button" data-filter="windows" aria-pressed="false">Windows &amp; support · 3</button>
+      <button type="button" data-filter="linux-net" aria-pressed="false">Linux &amp; networking · 2</button>
+      <button type="button" data-filter="pm" aria-pressed="false">Project mgmt · 3</button>
+    </div>
+    <p class="proj-count" id="projCount" aria-live="polite">Showing all 10 projects</p>
+
+    <div class="proj-grid" id="projGrid">
+
+      <article class="proj featured" data-cat="security">
+        <div class="proj-top">
+          <div><p class="module">Security Fundamentals</p><h3>Wazuh SIEM/XDR Security Monitoring Lab</h3></div>
+          <div class="grade"><b>97%</b><span>module grade</span></div>
+        </div>
+        <span class="kind"><span class="star">★ Featured</span> · Hands-on lab</span>
+        <a class="thumb" href="evidence/23d5d19c9dbf.pdf" data-evidence="wazuh" data-pages="3" tabindex="-1" aria-hidden="true"><img src="assets/4428f181b80b.jpg" alt="" loading="lazy"></a>
+        <p>Deployed the Wazuh 4.12 SIEM/XDR platform on Ubuntu Server, registered a monitored endpoint, and triaged its alerts as a SOC analyst would.</p>
+        <div class="chips"><span class="chip">Wazuh 4.12</span><span class="chip">Alert triage</span><span class="chip">MITRE ATT&amp;CK</span><span class="chip">FIM</span></div>
+        <div class="proj-actions">
+          <a class="evidence" href="evidence/23d5d19c9dbf.pdf" data-evidence="wazuh" data-pages="3" aria-label="View evidence for the Wazuh SIEM/XDR lab — opens evidence viewer on this page">View evidence <span class="pdf">3 pages · PDF</span></a>
+        </div>
+        <details>
+          <summary>What I did</summary>
+          <ul>
+            <li><b>Built the platform</b> — 8&nbsp;GB Hyper-V VM, all-in-one install over SSH, firewall ports, TLS, default admin password changed.</li>
+            <li><b>Triaged 24h of alerts</b> — 0 Critical, 0 High, 134 Medium, 116 Low; reviewed malware, threat-hunting and PCI DSS views.</li>
+            <li><b>Investigated the endpoint</b> — agent active; top MITRE tactic Defense Evasion; 3,494 files in the FIM inventory.</li>
+            <li><b>Checked vulnerabilities</b> — detection clean, no critical/high findings; compared Wazuh with Splunk, Sentinel and QRadar.</li>
+          </ul>
+        </details>
+      </article>
+
+      <article class="proj featured" data-cat="windows">
+        <div class="proj-top">
+          <div><p class="module">Windows Server &amp; Active Directory</p><h3>Enterprise Windows Server &amp; Active Directory Lab</h3></div>
+          <div class="grade"><b>95%</b><span>module grade</span></div>
+        </div>
+        <span class="kind"><span class="star">★ Featured</span> · Hands-on lab</span>
+        <a class="thumb" href="evidence/d0449afc6cd2.pdf" data-evidence="windows-server" data-pages="4" tabindex="-1" aria-hidden="true"><img src="assets/431875f3e04e.jpg" alt="" loading="lazy"></a>
+        <p>Built a two-server Windows Server 2022 domain from scratch in Hyper-V — then verified every service actually worked.</p>
+        <div class="chips"><span class="chip">Active Directory</span><span class="chip">DHCP &amp; DNS</span><span class="chip">Group Policy</span><span class="chip">VPN / RADIUS</span></div>
+        <div class="proj-actions">
+          <a class="evidence" href="evidence/d0449afc6cd2.pdf" data-evidence="windows-server" data-pages="4" aria-label="View evidence for the Windows Server and Active Directory lab — opens evidence viewer on this page">View evidence <span class="pdf">4 pages · PDF</span></a>
+        </div>
+        <details>
+          <summary>What I did</summary>
+          <ul>
+            <li><b>Domain build</b> — domain controller/global catalog, second server installed over the network with WDS, domain join.</li>
+            <li><b>Core services</b> — DHCP scopes, reservations and failover; DNS zones with conditional forwarding.</li>
+            <li><b>Identity &amp; policy</b> — OUs, nested groups, account provisioning, GPO for lockout, folder redirection and app restrictions.</li>
+            <li><b>Remote access &amp; files</b> — RRAS VPN via NPS/RADIUS, DFS replicated folders, plus CA auto-enrolment, iSCSI and WSUS patching.</li>
+          </ul>
+        </details>
+      </article>
+
+      <article class="proj featured" data-cat="linux-net">
+        <div class="proj-top">
+          <div><p class="module">Linux Administration</p><h3>Fedora Linux Server Administration Lab</h3></div>
+          <div class="grade"><b>99%</b><span>module grade</span></div>
+        </div>
+        <span class="kind"><span class="star">★ Featured</span> · Hands-on lab</span>
+        <a class="thumb" href="evidence/5506bf39b3e0.pdf" data-evidence="linux" data-pages="3" tabindex="-1" aria-hidden="true"><img src="assets/ca003a44c9d8.jpg" alt="" loading="lazy"></a>
+        <p>Built a Fedora 44 server and administered it from the command line — storage, users, automation and services, each tested from my Windows host.</p>
+        <div class="chips"><span class="chip">Fedora 44</span><span class="chip">Bash</span><span class="chip">SSH / SFTP</span><span class="chip">Apache</span></div>
+        <div class="proj-actions">
+          <a class="evidence" href="evidence/5506bf39b3e0.pdf" data-evidence="linux" data-pages="3" aria-label="View evidence for the Fedora Linux server lab — opens evidence viewer on this page">View evidence <span class="pdf">3 pages · PDF</span></a>
+        </div>
+        <details>
+          <summary>What I did</summary>
+          <ul>
+            <li><b>Build &amp; storage</b> — Gen 2 VM, full dnf update, 50&nbsp;GB disk split ext4/XFS and mounted persistently via /etc/fstab.</li>
+            <li><b>Automation</b> — shell scripting, Git, tar backups, cron-scheduled weekly backup.</li>
+            <li><b>Users &amp; permissions</b> — admin in the wheel group; file locked to owner-read-only (chmod 400).</li>
+            <li><b>Services</b> — SSH via PuTTY, Apache custom page, vsftpd + FileZilla SFTP both directions, firewalld rules.</li>
+          </ul>
+          <p class="honest">Lab honesty: SSH root sign-in and anonymous FTP were exercise settings — on a production server both would be locked down.</p>
+        </details>
+      </article>
+
+      <article class="proj" data-cat="windows">
+        <div class="proj-top">
+          <div><p class="module">Windows Client Administration</p><h3>Enterprise Windows Client Deployment Lab</h3></div>
+          <div class="grade"><b>94%</b><span>module grade</span></div>
+        </div>
+        <span class="kind">Hands-on lab · final project</span>
+        <p>The full desktop cycle: PXE-imaged a workstation, upgraded it to Windows 11, joined the domain, locked it down with Group Policy.</p>
+        <div class="chips"><span class="chip">WDS / PXE</span><span class="chip">Windows 11</span><span class="chip">Group Policy</span><span class="chip">WinRM</span></div>
+        <div class="proj-actions">
+          <a class="evidence" href="evidence/1be9c1950158.pdf" data-evidence="windows-client" data-pages="4" aria-label="View evidence for the Windows client deployment lab — opens evidence viewer on this page">View evidence <span class="pdf">4 pages · PDF</span></a>
+        </div>
+        <details>
+          <summary>What I did</summary>
+          <ul>
+            <li><b>Infrastructure</b> — Windows Server 2025 DC (AD, DNS, authorised DHCP, WDS) on a dual-network Hyper-V lab.</li>
+            <li><b>Rollout</b> — PXE install of Windows 10, in-place upgrade to Windows 11, domain join, RSAT.</li>
+            <li><b>Policy lockdown</b> — Marketing OU; Control Panel blocked; password policy enforced and verified with gpresult and a live sign-in test.</li>
+            <li><b>Day-to-day admin</b> — NTFS permissions (icacls), restore checkpoint, firewall rule, remote PowerShell via WinRM.</li>
+          </ul>
+        </details>
+      </article>
+
+      <article class="proj" data-cat="security">
+        <div class="proj-top">
+          <div><p class="module">Security Fundamentals</p><h3>Practical Security Risk Assessment</h3></div>
+          <div class="grade"><b>97%</b><span>module grade</span></div>
+        </div>
+        <span class="kind">Written assignment</span>
+        <p>Scored four systems impact × likelihood and ranked them — DMZ web server highest at 81/100, print server lowest at 16 — with controls in proportion.</p>
+        <div class="chips"><span class="chip">Risk scoring</span><span class="chip">DMZ</span><span class="chip">WAF</span><span class="chip">GRC</span></div>
+        <div class="proj-actions">
+          <a class="evidence" href="evidence/a0548238c792.pdf" data-evidence="risk-assessment" data-pages="2" aria-label="View evidence for the security risk assessment — opens evidence viewer on this page">View evidence <span class="pdf">2 pages · PDF</span></a>
+        </div>
+        <details>
+          <summary>What I did</summary>
+          <ul>
+            <li><b>Method</b> — 1–10 impact × likelihood scores, so prioritisation is visible and defensible.</li>
+            <li><b>Top risks</b> — DMZ web server (patching, scanning, WAF, monitoring) and file server (access controls, backups, endpoint protection).</li>
+            <li><b>Decision-ready memo</b> — every score tied to a threat, a business impact, and a recommended control.</li>
+          </ul>
+          <p class="honest">Written for a hypothetical organisation — recommendations in a memo, not changes on a live system. Paired with the Wazuh lab: detection, plus deciding where protection matters most.</p>
+        </details>
+      </article>
+
+      <article class="proj" data-cat="windows">
+        <div class="proj-top">
+          <div><p class="module">Windows Client Administration</p><h3>PowerShell Administration Automation</h3></div>
+          <div class="grade"><b>94%</b><span>module grade</span></div>
+        </div>
+        <span class="kind">Hands-on scripting</span>
+        <p>One tested script, four admin tasks — inventory, service auto-restart, disk reporting, safe folder creation. One more than the brief required.</p>
+        <div class="chips"><span class="chip">PowerShell</span><span class="chip">Service recovery</span><span class="chip">WMI</span><span class="chip">Idempotency</span></div>
+        <div class="proj-actions">
+          <a class="evidence" href="evidence/358a892e5ddb.pdf" data-evidence="powershell" data-pages="3" aria-label="View evidence for the PowerShell automation project — opens evidence viewer on this page">View evidence <span class="pdf">3 pages · PDF</span></a>
+        </div>
+        <details>
+          <summary>What I did</summary>
+          <ul>
+            <li><b>Inventory</b> — WMI queries for OS build, CPU, memory, domain membership.</li>
+            <li><b>Service monitor</b> — checks Print Spooler, Windows Update and BITS, restarts any stopped; BITS was caught stopped in testing, so recovery was proven.</li>
+            <li><b>Disk &amp; folders</b> — free-space report in GB; Test-Path before New-Item, so re-runs are safe.</li>
+          </ul>
+          <p class="honest">The brief allowed researching code online and AI resources — researched, adapted, then tested hands-on, not written unaided. Next: logging and Get-CimInstance over legacy Get-WmiObject.</p>
+        </details>
+      </article>
+
+      <article class="proj" data-cat="linux-net">
+        <div class="proj-top">
+          <div><p class="module">Networking Administration</p><h3>IPv4 Subnetting &amp; Route Summarization</h3></div>
+          <div class="grade"><b>91%</b><span>module grade</span></div>
+        </div>
+        <span class="kind">Written assignment</span>
+        <p>IPv4 addressing end to end: subnetting to a required count, usable ranges, same-subnet checks, and summarising four /24s into one /22 route.</p>
+        <div class="chips"><span class="chip">Subnetting</span><span class="chip">CIDR</span><span class="chip">Supernetting</span></div>
+        <div class="proj-actions">
+          <a class="evidence" href="evidence/e5722dbe334d.pdf" data-evidence="networking" data-pages="3" aria-label="View evidence for the subnetting and route summarization assignment — opens evidence viewer on this page">View evidence <span class="pdf">3 pages · PDF</span></a>
+        </div>
+        <details>
+          <summary>What I did</summary>
+          <ul>
+            <li><b>Subnetting by count</b> — borrowed bits via 2ⁿ, masks and block sizes across /8, /16 and /24 networks.</li>
+            <li><b>At scale</b> — 101.0.0.0/8 divided into 1,300 subnets at /19, 8,190 usable hosts each.</li>
+            <li><b>Troubleshooting logic</b> — broadcast addresses and same-subnet analysis for six host pairs.</li>
+          </ul>
+          <p class="honest">A written assignment, not a hands-on lab — the addressing logic underneath the DHCP, DNS and VPN services in my Windows and Linux labs.</p>
+        </details>
+      </article>
+
+      <article class="proj" data-cat="pm">
+        <div class="proj-top">
+          <div><p class="module">IT Project Management · 1 of 3</p><h3>Enterprise Windows 11 Upgrade — Planning Case</h3></div>
+          <div class="grade"><b>88%</b><span>module grade</span></div>
+        </div>
+        <span class="kind">Simulated planning case</span>
+        <p>Full planning package for a simulated 1,300-device Windows 11 rollout across 16 countries — charter to executive presentation, all cross-referenced.</p>
+        <div class="chips"><span class="chip">Charter &amp; WBS</span><span class="chip">Gantt</span><span class="chip">RACI</span><span class="chip">Risk register</span></div>
+        <div class="proj-actions">
+          <a class="evidence" href="evidence/1d6c601d80bf.pdf" data-evidence="contoso-planning" data-pages="3" aria-label="View evidence for the Windows 11 upgrade planning case — opens evidence viewer on this page">View evidence <span class="pdf">3 pages · PDF</span></a>
+        </div>
+        <details>
+          <summary>What I did</summary>
+          <ul>
+            <li><b>Charter &amp; schedule</b> — scope, TPM 2.0/Secure Boot requirements, 10 work packages, pilot before regional waves; targets: zero data loss, ≥95% satisfaction.</li>
+            <li><b>People &amp; risk</b> — RACI across 19 roles, 17-item communication plan, 10 scored risks (top: hardware delay, Critical).</li>
+            <li><b>Budget</b> — bottom-up $3.81M scenario estimate incl. 10% contingency, consistent across every document.</li>
+          </ul>
+          <p class="honest">A hypothetical classroom case — I planned the upgrade; I did not deliver it or spend the budget.</p>
+        </details>
+      </article>
+
+      <article class="proj" data-cat="pm">
+        <div class="proj-top">
+          <div><p class="module">IT Project Management · 2 of 3</p><h3>Incident Response &amp; Escalation Plan</h3></div>
+          <div class="grade"><b>88%</b><span>module grade</span></div>
+        </div>
+        <span class="kind">Simulated planning case</span>
+        <p>Four incident playbooks for the simulated rollout — 26 response steps, each owned, each with a tiered escalation path.</p>
+        <div class="chips"><span class="chip">Containment-first</span><span class="chip">Escalation design</span><span class="chip">Root-cause analysis</span></div>
+        <div class="proj-actions">
+          <a class="evidence" href="evidence/7c2aec8b1534.pdf" data-evidence="contoso-incident" data-pages="3" aria-label="View evidence for the incident response and escalation plan — opens evidence viewer on this page">View evidence <span class="pdf">3 pages · PDF</span></a>
+        </div>
+        <details>
+          <summary>What I did</summary>
+          <ul>
+            <li><b>Contain first</b> — pause the migration, stop the defective image, pause the location, declare the UAT incident.</li>
+            <li><b>Diagnose &amp; verify</b> — preserved logs and evidence; corrected image piloted behind an approval gate before resuming.</li>
+            <li><b>Tiered escalation</b> — front-line support → system administration → project manager → sponsor where schedule or acceptance is at stake.</li>
+          </ul>
+          <p class="honest">Rollout incident planning — not a SOC security incident-response plan, and the incidents were simulated.</p>
+        </details>
+      </article>
+
+      <article class="proj" data-cat="pm">
+        <div class="proj-top">
+          <div><p class="module">IT Project Management · 3 of 3</p><h3>Vendor Service Agreement (SLA)</h3></div>
+          <div class="grade"><b>88%</b><span>module grade</span></div>
+        </div>
+        <span class="kind">Simulated planning case</span>
+        <p>The agreement with the external deployment provider: scope, least-privilege access, explicit exclusions, and reporting with sign-off.</p>
+        <div class="chips"><span class="chip">Vendor scope</span><span class="chip">Least privilege</span><span class="chip">Exclusions</span></div>
+        <div class="proj-actions">
+          <a class="evidence" href="evidence/5ed8aa1723e7.pdf" data-evidence="contoso-sla" data-pages="2" aria-label="View evidence for the vendor service agreement — opens evidence viewer on this page">View evidence <span class="pdf">2 pages · PDF</span></a>
+        </div>
+        <details>
+          <summary>What I did</summary>
+          <ul>
+            <li><b>Scope</b> — imaging, compatibility checks, data migration, pilot with approval gate before full rollout.</li>
+            <li><b>Least-privilege access</b> — vendor access specified across AD, networks, tools and data: what the job needs, no more.</li>
+            <li><b>Exclusions &amp; reporting</b> — training and unrelated issues out of scope; daily status and critical-incident reporting.</li>
+          </ul>
+          <p class="honest">A simulated-case agreement — no uptime/response-time targets or penalties, and no real vendor was managed against it.</p>
+        </details>
+      </article>
+
+    </div>
+    <p class="proj-note">All ten projects are individual work. One summary still to come: <strong>PC Support</strong> will be added once its files have been reviewed, so every claim here stays backed by the actual work. Raw project files are not published — only clean summaries and evidence packs.</p>
+  </section>
+
+  <section id="skills">
+    <div class="sec-head">
+      <div class="rule"></div>
+      <h2>Skills</h2>
+      <p>Only what the projects above and my analysis practice actually demonstrate.</p>
+    </div>
+    <div class="skills-grid">
+      <div class="skill-group">
+        <h3>Security &amp; networking</h3>
+        <div class="chips">
+          <span class="chip">Wazuh SIEM/XDR</span><span class="chip">Alert triage</span><span class="chip">MITRE ATT&amp;CK</span>
+          <span class="chip">Risk assessment</span><span class="chip">IPv4 subnetting</span><span class="chip">VPN / RADIUS</span>
+          <span class="chip">Firewall rules</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h3>Windows &amp; IT support</h3>
+        <div class="chips">
+          <span class="chip">Windows Server 2022/2025</span><span class="chip">Active Directory</span><span class="chip">Group Policy</span>
+          <span class="chip">DHCP &amp; DNS</span><span class="chip">WDS / PXE imaging</span><span class="chip">PowerShell</span>
+          <span class="chip">Hyper-V</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h3>Linux</h3>
+        <div class="chips">
+          <span class="chip">Fedora &amp; Ubuntu Server</span><span class="chip">Bash scripting</span><span class="chip">SSH / SFTP</span>
+          <span class="chip">Apache</span><span class="chip">systemd &amp; cron</span><span class="chip">Git</span>
+          <span class="chip">Log analysis</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h3>Business analysis &amp; delivery</h3>
+        <div class="chips">
+          <span class="chip">Requirements &amp; UAT</span><span class="chip">Agile / Scrum</span><span class="chip">Jira</span>
+          <span class="chip">SQL</span><span class="chip">Power BI</span><span class="chip">Risk &amp; RACI</span>
+          <span class="chip">Change management</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="sec-head">
+      <div class="rule"></div>
+      <h2>Experience</h2>
+      <p>13 years in banking, now retraining in IT — the operations grounding behind the labs above.</p>
+    </div>
+    <ol class="timeline">
+      <li>
+        <span class="when">Apr 2026 – May 2027</span>
+        <h3>IT Administration student (Cybersecurity) — triOS College</h3>
+        <p>Diploma in progress: Windows Server &amp; AD, Linux, Security Fundamentals, Windows Client, Networking, IT Project Management and PC Support completed; Advanced Networking next.</p>
+      </li>
+      <li>
+        <span class="when">Jun 2023 – Mar 2025</span>
+        <h3>Business Analyst — Crystal Edge Care, Canada</h3>
+        <p>Healthcare requirements and workflows, EHR/practice systems, testing and validation.</p>
+      </li>
+      <li>
+        <span class="when">Jun 2020 – May 2023</span>
+        <h3>Business Analyst — Zenith Bank Plc</h3>
+        <p>UAT, system integrations, CRM enhancement, dashboards, Agile/Scrum delivery, change management.</p>
+      </li>
+      <li>
+        <span class="when">Jan 2018 – May 2020</span>
+        <h3>Business Operation Analyst — Zenith Bank Plc</h3>
+        <p>Data migration, scrubbing and validation; functional/performance testing and UAT; post-migration data integrity.</p>
+      </li>
+      <li>
+        <span class="when">Jan 2014 – Dec 2017</span>
+        <h3>Cash Officer — Zenith Bank Plc</h3>
+        <p>Incl. interim head of operations and fund-transfer work: branch cash availability, ATMs kept running, systems kept available for operators, override approvals.</p>
+      </li>
+      <li>
+        <span class="when">Apr 2010 – Dec 2013</span>
+        <h3>Teller — Zenith Bank Plc</h3>
+        <p>Front-line customer service — helping customers meet their needs and financial goals.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section id="credentials">
+    <div class="sec-head">
+      <div class="rule"></div>
+      <h2>Credentials &amp; education</h2>
+    </div>
+    <div class="cred-grid">
+      <div class="cred">
+        <div class="abbr">PMP</div>
+        <h3>Project Management Professional — PMI</h3>
+        <p>Earned May 2025 · active to May 2028</p>
+      </div>
+      <div class="cred">
+        <div class="abbr">CBAP</div>
+        <h3>Certified Business Analysis Professional — IIBA</h3>
+        <p>Earned November 2024 · active to November 2027</p>
+      </div>
+      <div class="cred">
+        <div class="abbr">CMAC</div>
+        <h3>Scrum Master Accredited Certification</h3>
+        <p>International Scrum Institute</p>
+      </div>
+    </div>
+    <div class="edu">
+      <div class="edu-row"><div><b>Diploma, IT Administration (Cybersecurity focus)</b> <span>— triOS College</span></div><span class="when">2026 – May 2027</span></div>
+      <div class="edu-row"><div><b>Postgraduate Certificate, Business Management</b> <span>— Lambton College, Sarnia</span></div></div>
+      <div class="edu-row"><div><b>MSc Economics</b> <span>— Ahmadu Bello University, Zaria</span></div></div>
+      <div class="edu-row"><div><b>BSc Economics</b> <span>— Kogi State University, Anyigba</span></div></div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="sec-head">
+      <div class="rule"></div>
+      <h2>Banking discipline, now applied to IT security</h2>
+    </div>
+    <div class="about-grid">
+      <div>
+        <p>I spent <strong>13 years in banking</strong> at Zenith Bank — teller, cash officer, interim head of operations, then business operations analysis and business analysis. The work I enjoyed most: helping customers meet their goals, and keeping the systems behind the counter running.</p>
+        <p>Since April 2026 I've been building on that grounding with a <strong>triOS College diploma in IT Administration (cybersecurity focus)</strong> — the hands-on labs above. My PMP and CBAP skills carry straight across: requirements, risk assessment and explaining technical risk in business terms are what security and IT teams use every day.</p>
+      </div>
+      <div class="card">
+        <h3>What I bring from banking</h3>
+        <ul class="role-list">
+          <li>Customer-first support, front-line since 2010</li>
+          <li>Access &amp; override approvals for operators</li>
+          <li>ATMs and operator systems kept available</li>
+          <li>Requirements, UAT and change delivery</li>
+        </ul>
+        <p class="note">Also open to business analyst and project manager roles where my PMP and CBAP add value.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="contact" id="contact">
+    <h2>Let's connect</h2>
+    <p>Available to start now in IT technical support, cybersecurity or network support, alongside my diploma. Reach me on LinkedIn or by email.</p>
+    <div class="hero-actions" style="margin-top:0">
+      <a class="btn btn-primary" href="https://www.linkedin.com/in/sunday-omale-1317a6292" target="_blank" rel="noopener">Sunday Omale on LinkedIn ↗</a>
+      <a class="btn btn-ghost" href="mailto:sunnyomale442@gmail.com?subject=Opportunity%20for%20Sunday%20Omale">sunnyomale442@gmail.com</a>
+    </div>
+  </div>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Sunday Omale · Ontario, Canada · Updated December 2026</span>
+    <span>triOS IT Administration (Cybersecurity) · PMP · CBAP</span>
+    <span><a href="https://www.linkedin.com/in/sunday-omale-1317a6292" target="_blank" rel="noopener">LinkedIn</a> · <a href="mailto:sunnyomale442@gmail.com?subject=Opportunity%20for%20Sunday%20Omale">Email</a></span>
+  </div>
+</footer>
+
+<div class="viewer" id="viewer" hidden role="dialog" aria-modal="true" aria-labelledby="viewerTitle">
+  <div class="viewer-bar">
+    <div class="viewer-title"><strong id="viewerTitle">Evidence pack</strong><span id="viewerMeta"></span></div>
+    <a class="viewer-pdf" id="viewerPdf" href="#" download>Download PDF</a>
+    <button class="viewer-close" id="viewerClose" type="button" aria-label="Close evidence viewer">✕ Close</button>
+  </div>
+  <div class="viewer-scroll" id="viewerScroll">
+    <div class="viewer-pages" id="viewerPages"></div>
+    <p class="viewer-end">End of evidence pack.<br>
+      <button class="viewer-close" id="viewerClose2" type="button">✕ Close and back to projects</button></p>
+  </div>
+</div>
+
+<script>
+(function(){
+  var buttons = document.querySelectorAll('.filters button');
+  var cards = document.querySelectorAll('#projGrid .proj');
+  var count = document.getElementById('projCount');
+  var labels = {all:'Showing all 10 projects', security:'Showing 2 security projects',
+                windows:'Showing 3 Windows & support projects',
+                'linux-net':'Showing 2 Linux & networking projects',
+                pm:'Showing 3 project management projects'};
+  buttons.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var f = btn.getAttribute('data-filter');
+      buttons.forEach(function(b){ b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+      cards.forEach(function(card){
+        var match = f === 'all' || card.getAttribute('data-cat') === f;
+        card.hidden = !match;
+      });
+      count.textContent = labels[f];
+    });
+  });
+  var navItems = {};
+  document.querySelectorAll('.nav a.item').forEach(function(a){
+    navItems[a.getAttribute('href').slice(1)] = a;
+  });
+  if ('IntersectionObserver' in window) {
+    var spy = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if (!e.isIntersecting) return;
+        Object.keys(navItems).forEach(function(k){
+          if (k === e.target.id) navItems[k].setAttribute('aria-current','true');
+          else navItems[k].removeAttribute('aria-current');
+        });
+      });
+    }, {rootMargin:'-30% 0px -60% 0px'});
+    Object.keys(navItems).forEach(function(id){
+      var el = document.getElementById(id);
+      if (el) spy.observe(el);
+    });
+  }
+  document.querySelectorAll('.proj').forEach(function(card){
+    var sum = card.querySelector('summary'), h = card.querySelector('h3');
+    if (sum && h) sum.setAttribute('aria-label', 'What I did — ' + h.textContent);
+  });
+  var printOpened = [];
+  window.addEventListener('beforeprint', function(){
+    printOpened = [];
+    document.querySelectorAll('.proj details:not([open])').forEach(function(d){
+      d.open = true; printOpened.push(d);
+    });
+  });
+  window.addEventListener('afterprint', function(){
+    printOpened.forEach(function(d){ d.open = false; });
+    printOpened = [];
+  });
+
+  /* Evidence viewer: opens on this page, so it works in in-app
+     webviews that silently ignore new-tab (target="_blank") links.
+     The link href still points at the PDF as a no-JS fallback. */
+  var viewer = document.getElementById('viewer');
+  var viewerTitle = document.getElementById('viewerTitle');
+  var viewerMeta = document.getElementById('viewerMeta');
+  var viewerPages = document.getElementById('viewerPages');
+  var viewerScroll = document.getElementById('viewerScroll');
+  var viewerPdf = document.getElementById('viewerPdf');
+  var lastOpener = null;
+
+  function openViewer(link){
+    var slug = link.getAttribute('data-evidence');
+    var pages = parseInt(link.getAttribute('data-pages'), 10) || 1;
+    var card = link.closest ? link.closest('.proj') : null;
+    var heading = card ? card.querySelector('h3') : null;
+    var title = heading ? heading.textContent : 'Evidence pack';
+    viewerTitle.textContent = title;
+    viewerMeta.textContent = 'Evidence pack · ' + pages + (pages === 1 ? ' page' : ' pages');
+    viewerPdf.href = link.getAttribute('href');
+    viewerPages.innerHTML = '';
+    for (var i = 1; i <= pages; i++) {
+      var fig = document.createElement('figure');
+      var cap = document.createElement('figcaption');
+      cap.textContent = 'Page ' + i + ' of ' + pages;
+      var img = document.createElement('img');
+      img.src = 'assets/ev-' + slug + '-' + i + '.jpg';
+      img.alt = title + ' — evidence page ' + i + ' of ' + pages;
+      img.width = 1700; img.height = 2200;
+      if (i > 1) img.loading = 'lazy';
+      fig.appendChild(cap);
+      fig.appendChild(img);
+      viewerPages.appendChild(fig);
+    }
+    lastOpener = link;
+    viewer.hidden = false;
+    document.documentElement.classList.add('viewer-open');
+    viewerScroll.scrollTop = 0;
+    document.getElementById('viewerClose').focus();
+  }
+  function closeViewer(){
+    viewer.hidden = true;
+    document.documentElement.classList.remove('viewer-open');
+    viewerPages.innerHTML = '';
+    if (lastOpener && lastOpener.focus) lastOpener.focus();
+    lastOpener = null;
+  }
+  document.querySelectorAll('[data-evidence]').forEach(function(link){
+    link.addEventListener('click', function(e){
+      if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button > 0) return;
+      e.preventDefault();
+      openViewer(link);
+    });
+  });
+  document.getElementById('viewerClose').addEventListener('click', closeViewer);
+  document.getElementById('viewerClose2').addEventListener('click', closeViewer);
+  viewerScroll.addEventListener('click', function(e){
+    if (e.target === viewerScroll) closeViewer();
+  });
+  document.addEventListener('keydown', function(e){
+    if (!viewer.hidden && (e.key === 'Escape' || e.key === 'Esc')) closeViewer();
+  });
+
+  /* External links (LinkedIn): some in-app webviews silently drop
+     new-tab requests, so if the new tab does not open, navigate
+     in place instead of leaving the tap doing nothing. */
+  document.querySelectorAll('a[target="_blank"]').forEach(function(link){
+    link.addEventListener('click', function(e){
+      if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button > 0) return;
+      e.preventDefault();
+      var w = null;
+      try { w = window.open(link.href, '_blank'); } catch (err) { w = null; }
+      if (w) { try { w.opener = null; } catch (err) {} }
+      else { window.location.href = link.href; }
+    });
+  });
+})();
+</script>
+</body>
+</html>
